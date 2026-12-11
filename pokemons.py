@@ -1,0 +1,51 @@
+pokes_geral = {
+    "01": {
+        "nome": "Pikachu",
+        "vida": 25,
+        "lvl": 1,
+        "tipo": "elétrico",
+        "ataques": ["Choque do Trovão", "Iron tail", "Quick Attack", "Electric Web"],
+    },
+    "02": {
+        "nome": "Rattata",
+        "vida": 30,
+        "lvl": 1,
+        "tipo": "normal",
+        "ataques": ["Tackle", "Bite", "Quick Attack", "Take Down"],
+    },
+    "03": {
+        "nome": "Pidgey",
+        "vida": 40,
+        "lvl": 1,
+        "tipo": "voador",
+        "ataques": ["Tackle", "Gust", "Quick Attack", "Wing Attack"],
+    },
+    "04": {
+        "nome": "Ekans",
+        "vida": 30,
+        "lvl": 1,
+        "tipo": "venenoso",
+        "ataques": ["Tackle", "Poison Sting", "Bite", "Acid"],
+    },
+    "05": {
+        "nome": "Bulbasaur",
+        "vida": 40,
+        "lvl": 1,
+        "tipo": "grama",
+        "ataques": ["Tackle", "Vine Whip", "Razor Leaf", "Quick Attack"],
+    },
+    "06": {
+        "nome": "Charmander",
+        "vida": 30,
+        "lvl": 1,
+        "tipo": "fogo",
+        "ataques": ["Fire Fang", "Ember", "Scratch", "Quick Attack"],
+    },
+    "07": {
+        "nome": "Squirtle",
+        "vida": 30,
+        "lvl": 1,
+        "tipo": "agua",
+        "ataques": ["Water Gun", "Bite", "Aqua Tail", "Quick Attack"],
+    },
+}
