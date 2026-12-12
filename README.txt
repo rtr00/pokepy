@@ -53,7 +53,7 @@ DIVISAO DAS RESPONSABILIDADES
 Versao da 3VA (grupo):
 - Alefi Matheus: codigo geral do jogo (menu, batalha e fluxo do programa).
 - Joao Anthony: ataques (ataques.py) e itens (itens.py).
-- [NOME COMPLETO DE QUEM ENTREGA A FINAL]: biblioteca de pokemons
+- Robert Ferreira da Silva: biblioteca de pokemons
   (pokemons.py).
 
 Versao final (apenas o integrante que seguiu para a final):
