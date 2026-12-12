@@ -30,15 +30,14 @@ def pegar_dano(nome_ataque):
 
 
 def pegar_vida_por_id(codigo_pokemon):
-    dados_pokemon = pokes_geral.get(codigo_pokemon)
-    if dados_pokemon is None:
-        return 0
-    return dados_pokemon.get("vida")
+    return pokes_geral[codigo_pokemon]["vida"]
 
 
 def ler_opcao(minimo, maximo):
     while True:
         texto = input("> ")
-        if texto.isdigit() and minimo <= int(texto) <= maximo:
-            return int(texto)
+        if texto.isdigit():
+            numero = int(texto)
+            if numero >= minimo and numero <= maximo:
+                return numero
         print(f"Opção inválida! Digite um número de {minimo} a {maximo}.")

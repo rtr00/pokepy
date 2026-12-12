@@ -2,11 +2,7 @@ import random
 import time
 import itens
 from pokemons import pokes_geral
-from caixa_texto import apareceu_poke
-from caixa_texto import caixa_texto_ataques
-from caixa_texto import pegar_dano
-from caixa_texto import pegar_vida_por_id
-from caixa_texto import ler_opcao
+from caixa_texto import apareceu_poke, caixa_texto_ataques, pegar_dano, pegar_vida_por_id, ler_opcao
 
 ID_PLAYER = "01"
 HP_MAX_PLAYER = 1000
@@ -20,7 +16,11 @@ jogador = {
 
 
 def listar_itens():
-    return [cod for cod in itens.inve_Iplayer if itens.inve_Iplayer[cod]["quantidade"] > 0]
+    disponiveis = []
+    for cod in itens.inve_Iplayer:
+        if itens.inve_Iplayer[cod]["quantidade"] > 0:
+            disponiveis.append(cod)
+    return disponiveis
 
 
 def mostrar_mochila():
@@ -128,7 +128,10 @@ def batalha(id_inimigo):
 
 
 def explorar():
-    ids = [cod for cod in pokes_geral if cod != ID_PLAYER]
+    ids = []
+    for cod in pokes_geral:
+        if cod != ID_PLAYER:
+            ids.append(cod)
     batalha(random.choice(ids))
 
 
@@ -144,9 +147,18 @@ def mostrar_pokedex():
             continue
         if cod in jogador["encontrados"]:
             poke = pokes_geral[cod]
-            capturado = "SIM" if cod in jogador["capturados"] else "não"
-            print(f"#{cod} {poke['nome']} | Tipo: {poke.get('tipo', '?')} | Nível: {poke.get('lvl', '?')} | Capturado: {capturado}")
-            print("   Ataques:", ", ".join(poke["ataques"]))
+            if cod in jogador["capturados"]:
+                capturado = "SIM"
+            else:
+                capturado = "não"
+            print(f"#{cod} {poke['nome']}")
+            print("   Tipo:", poke["tipo"])
+            print("   Nível:", poke["lvl"])
+            print("   Capturado:", capturado)
+            texto_ataques = ""
+            for ataque in poke["ataques"]:
+                texto_ataques = texto_ataques + ataque + ", "
+            print("   Ataques:", texto_ataques[:-2])
         else:
             print(f"#{cod} ???")
     print(f"Capturados: {len(jogador['capturados'])}")
